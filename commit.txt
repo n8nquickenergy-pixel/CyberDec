@@ -1,4 +1,4 @@
-19.12.2026          
+18.12.2026          
 
     - utworzono repozytorium CyberDec
     - utworzono awaryjny plik commit.txt // chodź jest szansa na md.
@@ -12,3 +12,4 @@
     - utworzono plik youtube.txt
     - utworzono plik tik-tok.txt
     
+
