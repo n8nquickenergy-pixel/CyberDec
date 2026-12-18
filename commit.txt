@@ -1,0 +1,14 @@
+19.12.2026          
+
+    - utworzono repozytorium CyberDec
+    - utworzono awaryjny plik commit.txt // chodź jest szansa na md.
+    - dodano folder CyberTelemetry
+    - utworzono plik CyberTelemetry/readme.md
+    - dodano folder CyberDeck
+    - utworzono plik CyberDeck/readme.md
+    - dodano folder CyberBeacon
+    - utworzono plik CyberBeacon/readme.md
+    - utworzono plik forbot.txt
+    - utworzono plik youtube.txt
+    - utworzono plik tik-tok.txt
+    
