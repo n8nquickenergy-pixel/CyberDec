@@ -13,3 +13,8 @@
     - utworzono plik tik-tok.txt
     
 
+19.12.2026
+
+    - dodano wstępny zarys Odcinek/ Vlog #0 w youtube.txt
+    - dodano folder CyberKey
+    - utworzono plik CyberKey/concept.md 
