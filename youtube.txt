@@ -1,39 +1,74 @@
 [CyberDECK - Zbuduj własny komputer!]
 
 
-Odcinek/ Vlog #0 - Wstęp
+Odcinek/ Vlog #0 - Wstęp 1.x
 
 {
     Ogólny wstęp projektu nie podzielony na specialne działy
     Całość powinna zamknąć się od 3 do maksymalnie 5 minut!!!
 } 
 
-<Scena_1> Siema, witam was w pełnoprawnym wstępie do projektu o super nazwie roboczej "CyberDec" // swoją drogą fajnie wyszło xd Cyber - Dec (December że Grudzień w sensie xdd)
+<Scena_1.1> Siema, witam was w pełnoprawnym wstępie do projektu o super nazwie roboczej "CyberDec" // swoją drogą fajnie wyszło xd Cyber - Dec (December że Grudzień w sensie xdd)
 I tak wiem, każdy kto interesuje się tematem wie że powstało mnówstwo róznych wariacji i wersji które ciężko będzie przebić, ale!
 
-<Scena_2> Z racji tego że mamy taki niefortunny przebieg wydarzeń ponieważ jakoś tak natchneło mnie na nauke cyberbezpieczeństwa pod kątem pentesting-u a jednocześnie zaczałem streamować na twitch
+<Scena_1.2> Z racji tego że mamy taki niefortunny przebieg wydarzeń ponieważ jakoś tak natchneło mnie na nauke cyberbezpieczeństwa pod kątem pentesting-u a jednocześnie zaczałem streamować na twitch
 007 First Light  - postanowiłem że pobawię się troche w Q i zbuduje pełnoprawny komputer przenośny może nie od podstaw za to z cieakwymi funkcjami którymi nie pogardził by nawet sam James Bond.
 
-<Scena_3> Sam projekt przewiduje realne ale jednak jak na Juniora w IT bajery które omówimy sobie później gdyż mam wam jeszcze fajniejszą rzecz do przekazania która w kontekście całego projektu może wam się przydać - o ile ją zapamniętacie. A są to 3 wyrazy xd GitHub, Forbot i TikTok. 
+<Scena_1.3> Sam projekt przewiduje realne ale jednak jak na Juniora w IT bajery które omówimy sobie później gdyż mam wam jeszcze fajniejszą rzecz do przekazania która w kontekście całego projektu może wam się przydać - o ile ją zapamniętacie. A są to 3 wyrazy xd GitHub, Forbot i TikTok. 
 
-<Scena_4> Chciałbym żeby całość była w miarę na bierząco przejrzysta na gihubie tzn. dla osób które bedą bardzo ciekawe projektu i siedzą w temacie, żeby te osoby miały wgląd do tego co się dzieje na bierząco. Dodatkowo zaanagażowana będzie społeczność poprzez "WorkLogi" na Forbocie a na koniec aktualizacje poszczególnych szybkich komponentów czy dokonań planowo bedę publikował na Tiktoku.
+<Scena_1.4> Chciałbym żeby całość była w miarę na bierząco przejrzysta na gihubie tzn. dla osób które bedą bardzo ciekawe projektu i siedzą w temacie, żeby te osoby miały wgląd do tego co się dzieje na bierząco. Dodatkowo zaanagażowana będzie społeczność poprzez "WorkLogi" na Forbocie a na koniec aktualizacje poszczególnych szybkich komponentów czy dokonań planowo bedę publikował na Tiktoku.
 
-<Scena_5> Chcę żeby taki podział umożliwił mi jedną najważniejszą rzecz! - możliwosć waszego udziałui w tym projekcie, co to oznacza? Każdy z was może wpaść na genialny pomysł ulepszenia mojego projektu w jakiś fajny spoosób który mogłby wylądować w moim projekcie dlatego też wychodze z założenia że jeśli bedę w stanie jakoś ciekawie zrealizować wasz pomysł bo pozowlą mi na to trzy rzeczy takie jak budżet, umiejętnosci i brak ograniczeń (szkrzynka ma swoje wymiary a i waga nie powinna być zbyt wielka) to postaramy się go wdrożyć i wycisnąć z tego pomysłu absolutne maximum!
-
-
+<Scena_1.5> Chcę żeby taki podział umożliwił mi jedną najważniejszą rzecz! - możliwosć waszego udziałui w tym projekcie, co to oznacza? Każdy z was może wpaść na genialny pomysł ulepszenia mojego projektu w jakiś fajny spoosób który mogłby wylądować w moim projekcie dlatego też wychodze z założenia że jeśli bedę w stanie jakoś ciekawie zrealizować wasz pomysł bo pozowlą mi na to trzy rzeczy takie jak budżet, umiejętnosci i brak ograniczeń (szkrzynka ma swoje wymiary a i waga nie powinna być zbyt wielka) to postaramy się go wdrożyć i wycisnąć z tego pomysłu absolutne maximum!
 
 
-<*** 
 
+
+<***
+    Informacje dotyczące uwag: 
+    Informacje dotyczące montażu: wstępnie montaż sceny 1.x został zaplanowany 23 grudnia.
+    Informacje dotyczące publikacji: Publikacja planowana materiału na koncówkę grudnia (całość nie tylko scena 1.x!)
+***>
+
+
+
+Odcinek/ Vlog #0 - Technikalia scena 2.x
+{
+    Najciekawsze, no prawie czyli sekcja techniczna
+    Całość powinna zamknąć się od 3 do maksymalnie 5 minut!!!
+} 
+
+
+<Scena_2.1>
+<Scena_2.2>
+<Scena_2.3>
+<Scena_2.4>
+<Scena_2.5>
+
+<***
+    Informacje dotyczące uwag: 
+    Informacje dotyczące montażu: 
+    Informacje dotyczące publikacji: 
 ***>
 
 
 
 
+NASTĘPNA SCENA (FORMATKA) // NIE BEDZIE BRANA POD UWAGĘ W COMMIT.TXT ORAZ W COMMIT NA GITHUB!
 
-<Scena_1>
-<Scena_2>
-<Scena_3>
-<Scena_4>
-<Scena_5>
->
+{
+    Najciekawsze, no prawie czyli sekcja techniczna
+    Całość powinna zamknąć się od 3 do maksymalnie 5 minut!!!
+} 
+
+
+<Scena_3.1>
+<Scena_3.2>
+<Scena_3.3>
+<Scena_3.4>
+<Scena_3.5>
+
+<***
+    Informacje dotyczące uwag: 
+    Informacje dotyczące montażu: 
+    Informacje dotyczące publikacji: 
+***>  

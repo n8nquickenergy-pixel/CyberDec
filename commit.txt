@@ -18,3 +18,18 @@
     - dodano wstępny zarys Odcinek/ Vlog #0 w youtube.txt
     - dodano folder CyberKey
     - utworzono plik CyberKey/concept.md 
+
+
+
+
+22.12.2026 
+    - w pliku youtube.txt zmieniono koncept scen z 1,2,3 na 1.x, 2.x, 3.x
+    - w pliku youtube.txt edytowano sekcję "<*** ***>" dotyczącą uwag, montażu i publikacji 
+    - w pliku youtube.txt dodano scenę 2.x
+    - usunięto folder CyberKey
+    - w pliku CyberBeacon/readme.md utworzono półpełny szkielet PL/EN
+    - utworzono plik CyberBeacon/changelog.md
+    - utworzono plik CyberBeacon/docs.md
+    - utworzono plik CyberBeacon/C_CyberBeacon/C_CyberBeacon.ino
+    - utworzono plik CyberBeacon/Python_CyberBeacon.py
+    - napisano wstępny szkielet pliku CyberBeacon/changelog.md
